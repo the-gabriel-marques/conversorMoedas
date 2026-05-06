@@ -1,50 +1,23 @@
-# Welcome to your Expo app 👋
+# Conversor de Moedas 💱🌍
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Aplicativo mobile construído com React Native e Expo para realizar a conversão manual de valores entre diferentes moedas (Real, Dólar, Euro e Libra) sem a necessidade de integração com APIs externas. O projeto utiliza taxas de câmbio fixas no código, focando na lógica de conversão matemática, manipulação de múltiplos estados e estilização de uma interface limpa e moderna.
 
-## Get started
+## 🚀 Funcionalidades
 
-1. Install dependencies
+* **Entrada validada:** Campo de texto focado em valores numéricos, com bloqueio para conversões zeradas, vazias ou com a mesma moeda de origem e destino.
+* **Seleção interativa de moedas:** Menus *dropdown* com exibição dinâmica da bandeira correspondente à moeda selecionada (BRL, USD, EUR, GBP).
+* **Troca Rápida (Swap):** Botão dedicado para inverter instantaneamente a moeda de origem e a de destino.
+* **Cálculo e Formatação Automática:** Lógica matemática centralizada em uma "moeda base" e formatação visual nativa do resultado usando o padrão monetário correto (R$, $, €, £).
+* **Histórico de Conversões:** Lista dinâmica rolável que salva e exibe em tempo real o histórico das últimas conversões realizadas pelo usuário durante a sessão.
+* **Interface Moderna:** Design organizado com o uso de cartões (*cards*), sombras (*elevation*), cantos arredondados e paleta de cores focada em usabilidade e clareza.
 
-   ```bash
-   npm install
-   ```
+## 🛠️ Tecnologias Utilizadas
 
-2. Start the app
-
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+* **React Native (Expo CLI):** Framework e plataforma principal.
+* **JavaScript:** Lógica de negócio e cálculos matemáticos.
+* **Expo Router:** Estruturação do aplicativo baseada em rotas de arquivo (pasta `app/`).
+* **React Hooks:** Utilização intensa do `useState` para controle do valor digitado, moedas selecionadas, resultado e array de histórico.
+* **@react-native-picker/picker:** Biblioteca da comunidade para renderização nativa dos menus de seleção.
+* **Intl.NumberFormat:** API nativa do JavaScript para formatação precisa de valores monetários.
+* **Componentes Nativos:** Uso de `View`, `Text`, `TextInput`, `TouchableOpacity`, `Image`, `SafeAreaView` e `FlatList`.
+* **StyleSheet:** Criação de estilos encapsulados e responsivos direto no componente.
